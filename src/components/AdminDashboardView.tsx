@@ -1901,11 +1901,11 @@ export function AdminDashboardView({
       {/* Product Add/Edit Modal */}
       {editingProduct && (
         <div
-          className="fixed inset-0 z-50 bg-slate-950/60 flex items-center justify-center p-4 overflow-y-auto"
+          className="fixed inset-0 z-50 bg-slate-950/60 flex items-start sm:items-center justify-center p-3 sm:p-4 overflow-hidden"
           role="dialog"
           aria-modal="true"
         >
-          <div className="bg-white border border-slate-200 rounded-xl max-w-2xl w-full p-6 my-8">
+          <div className="bg-white border border-slate-200 rounded-xl max-w-2xl w-full max-h-[90dvh] overflow-y-auto overscroll-contain touch-scroll p-5 sm:p-6 my-auto">
             <div className="flex items-center justify-between pb-4 border-b border-slate-200">
               <h3 className="font-display text-lg font-bold text-slate-900">
                 {isNewProduct ? 'Upload & Customize Product' : `Customize & Update ${editingProduct.sku}`}
@@ -1919,7 +1919,7 @@ export function AdminDashboardView({
               </button>
             </div>
 
-            <form onSubmit={handleSaveProductForm} className="mt-5 space-y-4 text-xs">
+            <form onSubmit={handleSaveProductForm} className="mt-5 space-y-4 text-xs pb-24">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block font-medium text-slate-700 mb-1">SKU</label>

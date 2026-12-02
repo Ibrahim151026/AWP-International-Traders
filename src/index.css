@@ -20,3 +20,8 @@
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
+
+.touch-scroll {
+  -webkit-overflow-scrolling: touch;
+}
+
